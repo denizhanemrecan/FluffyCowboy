@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+**/TextMesh[[:space:]]Pro/** linguist-vendored
+*.shader linguist-detectable=false
+
